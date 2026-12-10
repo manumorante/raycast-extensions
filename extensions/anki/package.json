@@ -97,18 +97,18 @@
     "@types/showdown": "^2.0.6",
     "@types/turndown": "^5.0.4",
     "axios": "^1.7.2",
-    "glob": "^10.0.0",
-    "npm-check-updates": "^16.14.20",
-    "rimraf": "^5.0.0",
+    "glob": "^15.0.3",
+    "npm-check-updates": "^23.1.1",
+    "rimraf": "^6.1.4",
     "rss-parser": "^3.13.0",
     "showdown": "^2.1.0",
     "turndown": "^7.2.0"
   },
   "devDependencies": {
-    "@raycast/eslint-config": "1.0.8",
+    "@raycast/eslint-config": "2.2.0",
     "@types/node": "20.14.10",
     "@types/react": "18.3.3",
-    "eslint": "^8.57.0",
+    "eslint": "^10.16.0",
     "prettier": "^3.3.2",
     "typescript": "^5.5.3"
   },
