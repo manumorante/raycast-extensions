@@ -40,12 +40,12 @@
     "node-fetch": "^3.0.0"
   },
   "devDependencies": {
-    "@raycast/eslint-config": "^1.0.6",
+    "@raycast/eslint-config": "^2.2.0",
     "@types/mkdirp": "^1.0.2",
     "@types/node": "^20.8.10",
     "@types/node-fetch": "^3.0.3",
     "@types/react": "^18.3.3",
-    "eslint": "^7.32.0",
+    "eslint": "^10.17.0",
     "react": "^18.2.0",
     "typescript": "^5.5.4"
   },
