@@ -244,7 +244,7 @@
     "@raycast/utils": "^1.18.1",
     "@tryfabric/martian": "^1.2.4",
     "date-fns": "^3.3.1",
-    "linkedom": "^0.16.8",
+    "linkedom": "^0.18.15",
     "node-fetch": "^3.3.2",
     "notion-to-md": "^3.1.1"
   },
