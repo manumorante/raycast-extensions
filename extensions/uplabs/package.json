@@ -21,7 +21,7 @@
     "@raycast/api": "^1.42.0",
     "@raycast/utils": "^1.4.10",
     "got": "^12.0.3",
-    "node-html-parser": "^5.3.3"
+    "node-html-parser": "^9.0.23"
   },
   "devDependencies": {
     "@types/node": "~16.10.0",
