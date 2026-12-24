@@ -200,7 +200,7 @@
     "@raycast/utils": "^1.18.0",
     "cross-fetch": "^4.1.0",
     "node-fetch": "^3.3.1",
-    "resend": "^4.1.2"
+    "resend": "^6.51.2"
   },
   "devDependencies": {
     "@raycast/eslint-config": "1.0.5",
